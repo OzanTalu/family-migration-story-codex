@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.DS_Store
+node_modules/
+.venv/
+.env*
+*.ged
+*.gedcom
+*.pdf
+*.mp4
+*.wav
+/report.html
+/familytree.json
+/research/
+/video/
+/private/
