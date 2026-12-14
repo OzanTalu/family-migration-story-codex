@@ -1,0 +1,14 @@
+interface:
+  display_name: Family Migration Story
+  short_description: Research family roots and narrate animated migration maps
+  default_prompt: Use $family-migration-story to turn my family tree into a sourced
+    report and narrated migration map.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
